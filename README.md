@@ -1,5 +1,11 @@
 # School Admission Form UI
 
+![Stack](https://img.shields.io/badge/Stack-HTML%20%2F%20CSS-0552df?style=flat-square) ![Project type](https://img.shields.io/badge/Project%20type-Form%20prototype-0f3cb0?style=flat-square)
+
+[Prerequisites](#prerequisites) · [Walkthrough](#step-by-step-walkthrough) · [File flow](#how-the-files-fit-together) · [Troubleshooting](#troubleshooting)
+
+---
+
 A static HTML prototype for a school admission flow, with separate admission, login, and sign-up screens. Open `index.html` to preview. Other screen files include `admission.html`, `login.html`, and `signup.html`.
 
 This repository does not provide a server-side admission or authentication service. Use fictional information only. Don't collect student records or passwords through this prototype.
@@ -21,8 +27,14 @@ Each screen has a separate HTML file. Image files live alongside those screens a
 
 ## Troubleshooting
 
+<details>
+<summary>Common preview and setup issues</summary>
+
 A page that reloads after submission does not indicate a successful application. There is no verified server-side submission flow here.
+
+</details>
 
 ## Scope and limitations
 
-The code is a screen prototype, not a production identity or admission system.
+> [!NOTE]
+> The code is a screen prototype, not a production identity or admission system.
