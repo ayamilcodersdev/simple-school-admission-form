@@ -23,6 +23,13 @@ A modern browser. Use fictional data for all previews.
 
 ## How the files fit together
 
+| Path | Role |
+| --- | --- |
+| [`index.html`](index.html) | Initial view |
+| [`admission.html`](admission.html) | Admission form |
+| [`login.html`](login.html) | Login mockup |
+| [`signup.html`](signup.html) | Sign-up mockup |
+
 Each screen has a separate HTML file. Image files live alongside those screens and are referenced by relative path.
 
 ## Troubleshooting
